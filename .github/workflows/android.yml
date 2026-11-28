@@ -45,4 +45,4 @@ jobs:
         with:
           name: NEBULA-GAME-LAUNCHER-PRO
           path: aplikasi/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
+          if-no-files-found:
